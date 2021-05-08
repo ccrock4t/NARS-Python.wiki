@@ -1,0 +1,1 @@
+![alt text](https://raw.githubusercontent.com/ccrock4t/NARS-Python/main/Documentation/Diagram.png)
