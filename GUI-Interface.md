@@ -1,3 +1,5 @@
+![](https://github.com/ccrock4t/NARS-Python/blob/main/Documentation/wiki-interface.png)
+
 **A:** Output box: shows the output of NARS
 
 **B:** Current Cycle Number (this number is stored in memory)
