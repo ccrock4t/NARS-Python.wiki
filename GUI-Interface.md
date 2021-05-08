@@ -9,5 +9,3 @@
 **D:** Play/Pause button
 
 **E:** Input box: Feed input into NARS. You can feed in multiple sentences at the same time by putting them on multiple lines.
-
-NARS runs much faster the less GUI you use since GUI is updated on the main thread, so the GUI should only be used for debugging and convenience purposes.
