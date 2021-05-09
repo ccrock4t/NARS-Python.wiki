@@ -1,4 +1,13 @@
-In each working cycle, a Task is selected from the Experience Buffer or a belief/goal is selected from a concept in Memory.
+Working Cycle:
+1. Process text from the input buffer
+2. Temporal Inference on events in EventBuffer
+3. Observe a task from the Experience Buffer, OR Consider a concept from memory
+4. One-Premise Inference
+5. Two-Premise Inference
+
+
+In each working cycle, the first premise is a Task is selected from the Experience Buffer or a belief/goal is selected from a concept in Memory.
+The second premise is a semantically related Task.
 
 **Judgment:**
 _Initial Processing_: single-premise inference -> revision -> add to the belief table
