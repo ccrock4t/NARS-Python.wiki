@@ -9,3 +9,4 @@ If it's from input and hasn't been answered yet, print the best currently known 
 
 **Goal:**
 _Initial Processing_: revision -> add to the desire table
+_Continued Processing_: Return if it fails Decision-Making rule -> execute goal if it's an Operation -> do two-premise semantic inference
