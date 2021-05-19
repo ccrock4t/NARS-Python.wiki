@@ -6,8 +6,8 @@ Working Cycle:
 5. Two-Premise Inference
 
 
-In each working cycle, the first premise is a Task is selected from the Experience Buffer or a belief/goal is selected from a concept in Memory.
-The second premise is a semantically related Task.
+In each working cycle, the first premise is a Task selected from the Experience Buffer or a belief/goal that is selected from a probabilistically selected concept in Memory.
+The second premise is a belief that is semantically related in some way to the first premise.
 
 **Judgment:**
 _Initial Processing_: single-premise inference -> revision -> add to the belief table
