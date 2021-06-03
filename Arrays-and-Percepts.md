@@ -5,7 +5,7 @@ Types of arrays include:
 + Statements (e.g. `({@P} --> [t])`)
 + Sentences (e.g. `({@P} --> [t]). %1.0;0.9%`)
 
-An array can be any size, and contains multiple elements which are accessed by their (relative or absolute) indices. Array indices are normalized into relative indices in the range [-1.0,1.0].
+An array can be any size, and contains multiple elements which may be accessed using their (relative or absolute) indices. Array indices are normalized into relative indices in the range [-1.0,1.0].
 
 A Percept is a special type of Judgment array:
 * The subject term is a singleton extensional set containing an array term.
