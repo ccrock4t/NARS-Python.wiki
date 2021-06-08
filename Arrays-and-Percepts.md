@@ -23,14 +23,14 @@ An example of a Percept element is: `({@eye[-0.5,0.5]} --> [bright]). %f;c%`, wh
 
 A 2D sentence array can represent a visual image, such as a 5x5 array representing a cross:
 
-`vision:`
-`[`
-`[0.0, 0.0, 255, 0.0, 0.0],`
-`[0.0, 0.0, 255, 0.0, 0.0],`
-`[255, 255, 255, 255, 255],`
-`[0.0, 0.0, 255, 0.0, 0.0],`
-`[0.0, 0.0, 255, 0.0, 0.0]`
-`]`
+`vision:`  
+`[`  
+`[0.0, 0.0, 255, 0.0, 0.0],`  
+`[0.0, 0.0, 255, 0.0, 0.0],`  
+`[255, 255, 255, 255, 255],`  
+`[0.0, 0.0, 255, 0.0, 0.0],`  
+`[0.0, 0.0, 255, 0.0, 0.0]`  
+`]`  
 
 
 GUI Visualization:
